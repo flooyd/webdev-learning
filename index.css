@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+    --font-code: 'Fira Code', monospace;
+  }
+
+body {
+    padding: 20px;
+    font-family: var(--font-body);
+    font-size: 16.67px;
+    color: #000;
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 16.67px;
+}
+
+.code-bubble {
+    background-color: #f0f0f0;
+    padding: 9.65px;
+    border-radius: 9.65px;
+    font-family: var(--font-code);
+    font-size: 13.89px;
+    color: #000;
+    width: fit-content;
+    display: inline-block;
+    margin-bottom: 16.67px;
+}
+
+p .code-bubble {
+    margin-bottom: 0;
+}

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link
+        href="https://googleapis.com/css2?family=Fira+Code:wght@400;500&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <title>Intro to HTML, CSS, and JavaScript</title>
+</head>
+
+<body>
+    <h1>Intro to HTML, CSS, and JavaScript</h1>
+    <p>Welcome to the world of HTML, CSS, and JavaScript! Here, you will learn the basics of each language and how to use them together to create a website.</p>
+    <p>HTML is the structure of the website. It is the skeleton of the website. It is the foundation of the website.</p>
+    <p class="code-bubble">
+        &lt;style&gt;!DOCTYPE html&gt;
+    </p>
+    <p class="code-bubble">&lt;h1&gt;Hello World&lt;/h1&gt;</p>
+    <p>CSS is the style of the website. It is the clothing of the website. It is the way the website looks.</p>
+    <p class="code-bubble">
+        h1 {
+            color: red;
+        }</p>
+    <p>JavaScript is the behavior of the website. It is the brain of the website. It is the way the website behaves.</p>
+    <p class="code-bubble">
+        console.log("Hello World");
+    </p>
+    <p>Now, let's put it all together! Create a file called <span class="code-bubble">index.html</span> and add the following code. Save and open it in your browser to see the result.</p>
+    <p class="code-bubble">
+        &lt;!DOCTYPE html&gt;
+        <br>
+        &lt;h1&gt;Hello World&lt;/h1&gt;
+        <br>
+        &lt;style&gt;
+        h1 {
+            color: red;
+        }
+        &lt;/style&gt;
+        <br>
+        &lt;script&gt;
+        console.log("Hello World");
+        &lt;/script&gt;
+    </p>
+    <p>And that's it! You have now created a website using HTML, CSS, and JavaScript.</p>
+    <h1>HTML</h1>
+    <p>HTML, or Hypertext Markup Language, is the standard markup language for creating web pages. It is used to create the structure of a web page.</p>
+    <p>HTML elements are the building blocks of HTML pages. An HTML element is defined by a start tag, some content, and an end tag.</p>
+    <p class="code-bubble">
+        &lt;h1&gt;Hello World&lt;/h1&gt;
+    </p>
+    <p>The &lt;h1&gt; tag defines a heading. The &lt;/h1&gt; tag is the end tag for the heading.</p>
+    <p>The content of the heading is "Hello World".</p>
+    <p>The &lt;h1&gt; tag is a block element. It will take up the full width of the parent element.</p>
+    <p>Please note that some tags, such as <span class="code-bubble">&lt;!DOCTYPE html&gt;</span> and <span class="code-bubble">&lt;br&gt;</span> do not need an end tag.</p>
+    <p>In fact, the <span class="code-bubble">&lt;!DOCTYPE html&gt;</span> tag is not even a tag at all. It is a declaration (a declaration is a statement that tells the browser what type of document it is).</p>
+    <p>Common HTML elements include:</p>
+    <span class="code-bubble">&lt;h1&gt;</span> - Defines a heading
+    <br>
+    <span class="code-bubble">&lt;p&gt;</span> - Defines a paragraph
+    <br>
+    <span class="code-bubble">&lt;a&gt;</span> - Defines a hyperlink
+    <br>
+    <span class="code-bubble">&lt;img&gt;</span> - Defines an image
+    <br>
+    <span class="code-bubble">&lt;div&gt;</span> - Defines a division
+    <br>
+    <span class="code-bubble">&lt;span&gt;</span> - Defines a span
+    <br>
+    <span class="code-bubble">&lt;button&gt;</span> - Defines a button
+    <br>
+    <span class="code-bubble">&lt;input&gt;</span> - Defines an input field
+    <br>
+    <span class="code-bubble">&lt;label&gt;</span> - Defines a label
+    <br>
+    <span class="code-bubble">&lt;form&gt;</span> - Defines a form
+    <br>
+    <p>HTML elements can be nested. For example, the <span class="code-bubble">&lt;div&gt;</span> tag can contain the <span class="code-bubble">&lt;p&gt;</span> tag.</p>
+    <p class="code-bubble">
+        &lt;div&gt;
+        <br>
+        &lt;p&gt;Hello World&lt;/p&gt;
+        <br>
+        &lt;/div&gt;
+    </p>
+    <p>HTML elements can have attributes. For example, the <span class="code-bubble">&lt;img&gt;</span> tag can have the <span class="code-bubble">src</span> attribute.</p>
+    <p class="code-bubble">
+        &lt;img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="Google Logo"&gt;
+    </p>
+    <p>The <span class="code-bubble">src</span> attribute is the source of the image. The <span class="code-bubble">alt</span> attribute is the alternative text for the image, which is used for accessibility (screen readers for example).</p>
+    <p>HTML elements can have classes. For example, the <span class="code-bubble">&lt;p&gt;</span> tag can have the <span class="code-bubble">class</span> attribute. Classes are used in CSS to style the element.</p>
+    <p class="code-bubble">
+        &lt;p class="red"&gt;Hello World&lt;/p&gt;
+    </p>
+    <p>HTML elements can have ids. For example, the <span class="code-bubble">&lt;p&gt;</span> tag can have the <span class="code-bubble">id</span> attribute. Ids are used in CSS to style the element. Ids are unique and can only be used once on a page.</p>
+    <p class="code-bubble">
+        &lt;p id="red"&gt;Hello World&lt;/p&gt;
+    </p>
+    <p>HTML elements can have "inline" styles. For example, the <span class="code-bubble">&lt;p&gt;</span> tag can have the <span class="code-bubble">style</span> attribute. Inline styles are used to style the element without modifying the CSS file.</p>
+    <p class="code-bubble">
+        &lt;p style="color: red;"&gt;Hello World&lt;/p&gt;
+    </p>
+    <h1>CSS</h1>
+    <p>CSS, or Cascading Style Sheets, is a stylesheet language used to describe the presentation of a document written in HTML. CSS describes how HTML elements should be displayed.</p>
+    <p>CSS is a declarative language, which means that it describes how the HTML elements should be displayed, rather than how to display them.</p>
+    <p>CSS is used to style the HTML elements. It is used to change the color, font, size, and more of the HTML elements.</p>
+    <p>CSS is used to create a consistent look and feel for a website.</p>
+    <p>A CSS selector is used to select the HTML elements to style. For example, the <span class="code-bubble">p</span> selector selects all <span class="code-bubble">&lt;p&gt;</span> elements.</p>
+    <p class="code-bubble">
+        p {
+            color: red;
+        }
+    </p>
+    <p>The <span class="code-bubble">p</span> selector is a CSS selector. It is used to select all <span class="code-bubble">&lt;p&gt;</span> elements.</p>
+    <p>The <span class="code-bubble">color: red;</span> is a CSS property. It is used to set the color of the text to red.</p>
+    <p>The <span class="code-bubble">color</span> is a CSS property.</p>
+    <p>The <span class="code-bubble">red</span> is a CSS value.</p>
+    <p>You can use class or id selectors to select the HTML elements to style. For example, the <span class="code-bubble">.red</span> selector selects all elements with the <span class="code-bubble">red</span> class.</p>
+    <p class="code-bubble">
+        .red {
+            color: red;
+        }
+    </p>
+    <p>And the <span class="code-bubble">#red</span> selector selects the element with the <span class="code-bubble">red</span> id.</p>
+    <p class="code-bubble">
+        #red {
+            color: red;
+        }
+    </p>
+    <p>You can also use the <span class="code-bubble">*</span> selector to select all HTML elements.</p>
+    <p class="code-bubble">
+        * {
+            color: red;
+        }
+    </p>
+    <p>A complete example looks like this:
+        <p class="code-bubble">
+            &lt;!DOCTYPE html&gt;
+            <br>
+            &lt;p&gt;Hello World&lt;/p&gt;
+            <br>
+            &lt;style&gt;
+            <br>
+            p {
+                color: red;
+            }
+            <br>
+            &lt;/style&gt;
+            <br>
+        </p>
+    </p>
+    <h1>JavaScript</h1>
+    <p>JavaScript is a programming language that allows you to implement complex features on web pages. Every time a web page does more than just sit there and display static information for you to look at—displaying timely content updates, interactive maps, animated 2D/3D graphics, scrolling video jukeboxes, or more—you can bet that JavaScript is probably involved.</p>
+    <p>A simple example of JavaScript is:</p>
+    <p class="code-bubble">
+        console.log("Hello World");
+    </p>
+    <p>The <span class="code-bubble">console</span> is what is called an object. An object is a collection of properties. A property is a key-value pair. The <span class="code-bubble">log</span> is a JavaScript function which is a property of the <span class="code-bubble">console</span> object. It is used to log a message to the console. The console is a developer tool that allows you to see the output of the JavaScript code.</p>
+    <p>The <span class="code-bubble">"Hello World"</span> is a string. A string is a sequence of characters. It is used to store text. Here, it is being passed as an <span class="code-bubble">argument</span> to the <span class="code-bubble">log</span> function.</p>
+    <p>Here is another example of JavaScript function which takes two arguments to calculate the sum of two numbers:</p>
+    <p class="code-bubble">
+        function add(a, b) {
+            <br>
+            return a + b;
+            <br>
+        }
+    </p>
+    <p>The <span class="code-bubble">function</span> is a JavaScript keyword. It is used to declare a function. The <span class="code-bubble">add</span> is the name of the function. The <span class="code-bubble">a</span> and <span class="code-bubble">b</span> are the arguments of the function.</p>
+    <p>The <span class="code-bubble">return</span> is the return value of the function. It is the value that is returned when the function is called, thus:</p>
+    <p class="code-bubble">
+        console.log(add(1, 2)); // 3
+    </p>
+    <p>The <span class="code-bubble">add(1, 2)</span> is the function call. It is the function that is called. The <span class="code-bubble">1</span> and <span class="code-bubble">2</span> are the arguments that are passed to the function. The <span class="code-bubble">3</span> is the return value of the function.</p>
+    <p>You can declare variables in JavaScript using the <span class="code-bubble">let</span> keyword. For example:</p>
+    <p class="code-bubble">
+        let name = "John";
+    </p>
+    <p>The <span class="code-bubble">let</span> is a JavaScript keyword. It is used to declare a variable. The <span class="code-bubble">name</span> is the name of the variable. The <span class="code-bubble">"John"</span> is the value of the variable.</p>
+    <p>You can also declare variables using the <span class="code-bubble">var</span> keyword. For example:</p>
+    <p class="code-bubble">
+        var name = "John";
+    </p>
+    <p>Finally, you can declare comments in JavaScript using the <span class="code-bubble">//</span> keyword. For example:</p>
+    <p class="code-bubble">
+        // This is a comment
+    </p>
+    <p>The <span class="code-bubble">//</span> is a JavaScript comment. It is used to comment out the code. The <span class="code-bubble">This is a comment</span> is the comment, which is ignored by the JavaScript interpreter.</p>
+    <p>You can also declare comments using the <span class="code-bubble">/*</span> and <span class="code-bubble">*/</span> keywords. For example:</p>
+    <p class="code-bubble">
+        /*
+        <br>
+        This is a comment
+        <br>
+        */
+    </p>
+    <p>The <span class="code-bubble">/*</span> is a JavaScript comment. It is used to comment out the code. The <span class="code-bubble">This is a comment</span> is the comment.</p>
+    <p>The <span class="code-bubble">*/</span> is the end of the comment.</p>
+    <p>A complete example looks like this:
+        <p class="code-bubble">
+            &lt;!DOCTYPE html&gt;
+            <br>
+            &lt;p&gt;Hello World&lt;/p&gt;
+            <br>
+            &lt;style&gt;
+            <br>
+            p {
+                color: red;
+            }
+            <br>
+            &lt;/style&gt;
+            <br>
+            &lt;script&gt;
+            <br>
+            let a = 1;
+            <br>
+            let b = 2;
+            <br>
+            let sum = add(a, b);
+            <br>
+            console.log(sum); // The sum of 1 and 2 is 3.
+            <br>
+            &lt;/script&gt;
+            <br>
+        </p>
+    </p>
+</html>
+
+<script>
+    console.log("Hello World");
+</script>
